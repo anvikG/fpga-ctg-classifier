@@ -1,0 +1,79 @@
+
+4. Printing statistics.
+
+=== ctg_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       49 wires
+      257 wire bits
+       11 public wires
+      213 public wire bits
+        9 ports
+       22 port bits
+      237 cells
+        1   BUFG
+      192   FDRE
+       18   IBUF
+        1   LUT2
+       21   LUT6
+        4   OBUF
+        1 submodules
+        1   forest
+
+   Estimated number of LCs:        956
+
+=== forest ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      575 wires
+     2701 wire bits
+        2 public wires
+      191 public wire bits
+        2 ports
+      191 port bits
+     1092 cells
+        6   CARRY4
+      151   LUT2
+      178   LUT3
+      182   LUT4
+      296   LUT5
+      279   LUT6
+
+   Estimated number of LCs:        935
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     1329 ctg_top
+     1092 forest
+
+        +----------Count including submodules.
+        | 
+      624 wires
+     2958 wire bits
+       13 public wires
+      404 public wire bits
+       11 ports
+      213 port bits
+        - memories
+        - memory bits
+        - processes
+     1329 cells
+        1   BUFG
+        6   CARRY4
+      192   FDRE
+       18   IBUF
+      152   LUT2
+      178   LUT3
+      182   LUT4
+      296   LUT5
+      300   LUT6
+        4   OBUF
+        1 submodules
+        1   forest
+
+   Estimated number of LCs:        956
+

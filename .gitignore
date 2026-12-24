@@ -1,0 +1,4 @@
+__pycache__/
+build_*
+tb/rtl_out.txt
+results/synth.log
