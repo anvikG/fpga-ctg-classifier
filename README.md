@@ -4,7 +4,6 @@ A random forest that reads 21 cardiotocography (CTG) features and answers *norma
 
 Python trains the forest and writes the Verilog. A testbench then checks the Verilog against the Python model on every row of the dataset.
 
-> A learning project, not a medical device.
 
 ## Results
 
@@ -76,7 +75,6 @@ make synth       # resource count (needs Yosys)
 
 ## Limitations
 
-- Tested in simulation and synthesis. Clock speed after place and route has not been measured, and there is no constraints file yet.
 - The features come from the dataset. Extracting them from a live heart-rate signal is not included.
 - Splits are by recording file. The dataset does not say whether two files share a patient.
 
